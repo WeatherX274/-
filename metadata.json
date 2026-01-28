@@ -1,0 +1,7 @@
+{
+  "name": "สมการน่ารู้",
+  "description": "An interactive educational platform for learning mathematical equations with clear explanations, formulas, and a post-test quiz.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
